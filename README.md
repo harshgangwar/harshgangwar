@@ -49,7 +49,7 @@ A selection of projects demonstrating my engineering interests and technical cap
 I'm always interested in discussing distributed systems, backend architecture, engineering leadership, and emerging technologies.
 
 - **GitHub:** [github.com/harshgangwar](https://github.com/harshgangwar)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/gangwarharsh/)
 
 ---
 
