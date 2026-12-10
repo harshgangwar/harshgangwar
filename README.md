@@ -1,67 +1,56 @@
 
 # Hey, I'm Harsh Gangwar 👋
 
-### Senior Software Engineer | Backend & Distributed Systems | Java | Python | AI Infrastructure
+### Senior Software Engineer | Backend Engineering | Distributed Systems | System Design
 
-I am a Senior Software Engineer with 10+ years of experience building scalable backend systems, distributed architectures, and high-throughput microservices.
+Senior Software Engineer with 10+ years of experience designing and building scalable backend systems, distributed architectures, and high-throughput microservices.
 
-I enjoy solving complex engineering problems involving system design, performance optimization, reliability, and large-scale data processing.
+I enjoy solving complex engineering challenges around scalability, reliability, performance optimization, and system architecture. I have experience driving technical initiatives, leading engineering projects, and delivering solutions from 0 to 1.
 
-Over the years, I've worked on e-commerce platforms, enterprise applications, service migrations, and distributed systems, focusing on building reliable solutions that scale.
-
-### 🚀 What I Work On
-
-- **Backend Engineering:** Java, Spring Boot, Microservices, REST APIs
-- **Distributed Systems:** Kafka, Redis, Event-Driven Architecture, Distributed Locking
-- **Databases:** MySQL, PostgreSQL, Cassandra, DynamoDB
-- **Cloud & Infrastructure:** AWS, Docker, Kubernetes, CI/CD
-- **System Design:** Scalability, High Availability, Caching, Rate Limiting, Resilience
-- **AI Engineering:** LLMs, AI Agents, MCP Servers, Incident Automation
-
-### 💡 Engineering Interests
-
-- Designing scalable and fault-tolerant distributed systems.
-- Building high-performance backend services.
-- Solving complex concurrency and consistency problems.
-- Exploring AI-powered engineering tools and agentic workflows.
-- Building products from 0 to 1.
-
-### 🛠️ Tech Stack
-
-**Languages**
-
-Java | Python | JavaScript | SQL
-
-**Backend & Frameworks**
-
-Spring Boot | Micronaut | REST APIs | Microservices
-
-**Messaging & Caching**
-
-Apache Kafka | Redis
-
-**Databases**
-
-MySQL | PostgreSQL | Cassandra | DynamoDB
-
-**Cloud & DevOps**
-
-AWS | Docker | Kubernetes | Git
-
-### 🔭 Currently Exploring
-
-- AI-powered incident management and automated RCA.
-- Multi-agent systems and MCP-based integrations.
-- LLM-powered developer productivity tools.
-- Scalable system architecture and engineering leadership.
-
-### 🤝 Let's Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/gangwarharsh/)
-- 🌐 [Personal Website](https://harshgangwar.github.io/)
-- 💻 [GitHub](https://github.com/harshgangwar)
-- 🧑‍💻 [Stack Overflow](https://stackoverflow.com/users/4499196/harsh)
+My engineering interests span distributed systems, event-driven architectures, cloud infrastructure, and AI-powered engineering automation.
 
 ---
 
-*Building reliable systems, solving hard problems, and continuously learning.*
+### Technical Expertise
+
+| Area | Technologies |
+|---|---|
+| Languages | Java, Python, JavaScript, SQL |
+| Backend | Spring Boot, Micronaut, Django, Flask, Microservices, REST APIs |
+| Messaging | Apache Kafka, Event-Driven Architecture |
+| Caching | Redis, Distributed Caching, Distributed Locking |
+| Databases | MySQL, PostgreSQL, Cassandra, DynamoDB |
+| Cloud & Infrastructure | AWS, Docker, Kubernetes, CI/CD |
+| Engineering | System Design, Scalability, High Availability, Performance Optimization |
+
+### Engineering Focus
+
+- **Distributed Systems:** Building scalable, fault-tolerant, and resilient backend services.
+- **System Architecture:** Designing high-throughput systems, microservices, and event-driven platforms.
+- **Performance Engineering:** Optimizing database queries, caching strategies, resource utilization, and API latency.
+- **Technical Leadership:** Driving architecture decisions, mentoring engineers, and owning end-to-end delivery.
+- **Product Engineering:** Taking complex initiatives from concept to production with a focus on reliability and business impact.
+
+### Currently Exploring
+
+- AI agents and multi-agent orchestration.
+- Model Context Protocol (MCP) and LLM integrations.
+- AI-powered incident management and automated root cause analysis.
+- Building intelligent engineering tools to improve developer productivity.
+
+### Featured Engineering Projects
+
+A selection of projects demonstrating my engineering interests and technical capabilities:
+
+*More projects and technical implementations will be added here as they evolve.*
+
+### Let's Connect
+
+I'm always interested in discussing distributed systems, backend architecture, engineering leadership, and emerging technologies.
+
+- **GitHub:** [github.com/harshgangwar](https://github.com/harshgangwar)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+
+---
+
+*Building scalable systems. Solving complex problems. Engineering for impact.*
