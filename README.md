@@ -1,7 +1,7 @@
 
 # Hey, I'm Harsh Gangwar 👋
 
-### Senior Software Engineer | Backend & Distributed Systems | Java | AI Infrastructure
+### Senior Software Engineer | Backend & Distributed Systems | Java | Python | AI Infrastructure
 
 I am a Senior Software Engineer with 10+ years of experience building scalable backend systems, distributed architectures, and high-throughput microservices.
 
